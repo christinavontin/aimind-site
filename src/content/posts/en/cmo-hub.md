@@ -15,10 +15,10 @@ role: hub
 faq:
   - q: What does a B2B CMO do?
     a: >-
-      The B2B CMO is the executive who translates market opportunity into sustainable business growth. The role covers six core responsibilities: capital allocation, measurable impact, sales and marketing alignment, market signals, org design, and market shaping. The most effective CMOs build capabilities across all six.
+      The B2B CMO is the executive who translates market opportunity into sustainable business growth. The role covers six core responsibilities. The CMO allocates capital, proves marketing’s impact, aligns sales and marketing, reads market signals, designs the marketing organization, and shapes the market. The most effective CMOs build capabilities across all six.
   - q: How can a B2B CMO prove marketing’s impact to the board?
     a: >-
-      Proof starts with a shared CRM connected to the marketing tools, along with shared definitions and one reporting source for marketing and sales. The most useful measure is influence: which won deals marketing touched, and how they compare on win rate, deal size, and velocity. Attribution to single touchpoints adds little in B2B sales, where buying groups research for months.
+      Proof starts with a shared CRM connected to the marketing tools, along with shared definitions and one reporting source for marketing and sales. The most useful measure is influence. It looks at the won deals marketing touched and how they compare with other deals on win rate, deal size, and velocity. Attribution to single touchpoints adds little in B2B sales, where buying groups research for months.
   - q: Why does sales and marketing alignment matter for AI search?
     a: >-
       Buyers research with AI tools such as ChatGPT and Perplexity before they contact a vendor. These systems assemble their answers from websites, data sheets, trade articles, and partner pages. The more consistently these sources describe a company, the more precisely AI can place it, and that helps decide who makes the shortlist.
@@ -30,7 +30,7 @@ faq:
       Gartner defines market shaping as influencing market dynamics by identifying and fulfilling unmet customer needs. According to a [Gartner survey of 125 CEOs and CFOs](https://www.gartner.com/en/newsroom/press-releases/2024-12-03-gartner-identifies-top-three-priorities-for-cmos-to-deliver-marketing-excellence-in-2025), only 14% of CMOs do this effectively. Companies whose CMO shapes the market are 2.6 times more likely to exceed their revenue and profit goals.
   - q: How should B2B CMOs allocate budget for AI?
     a: >-
-      CMOs should fund AI together with the data foundations, governance, and experienced people needed to scale it. AI often costs more than planned: in [McKinsey’s State of AI 2026 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai), one in five organizations reported that operating costs are constraining their AI use. Every result also needs review, and that is where experienced judgment creates value.
+      CMOs should fund AI together with the data foundations, governance, and experienced people needed to scale it. AI often costs more than planned. In [McKinsey’s State of AI 2026 survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai), one in five organizations reported that operating costs are constraining their AI use. Every result also needs review, and that is where experienced judgment creates value.
 sources:
   - author: Gartner
     title: Top Three Priorities for CMOs to Deliver Marketing Excellence in 2025
@@ -95,7 +95,7 @@ AI produces drafts that sound plausible, which is exactly why its errors don't a
 
 Experienced people gain value as AI takes on more of the work. The more drafts AI produces, the more depends on deciding which one holds up. A budget that funds AI credits without funding that judgment buys volume without direction. And cutting experienced staff now because they cost more than younger hires saves money exactly where AI is least able to step in.
 
-There is also a question that reaches beyond this year's budget. Junior staff have built their judgment on the very work AI now takes over: first drafts, research and summaries. If that work disappears, companies need another way for them to gain the experience that turns them into experts.
+There is also a question that reaches beyond this year's budget. AI now takes over first drafts, research, and summaries. Junior staff have built their judgment on exactly this work. If that work disappears, companies need another way for them to gain the experience that turns them into experts.
 
 The organizations that get this right invest differently. Gartner found that AI-ready organizations allocate 21.3% of their marketing budget to AI and run marketing budgets averaging 8.9% of revenue, well above the 7.8% average.
 
@@ -103,17 +103,17 @@ The organizations that get this right invest differently. Gartner found that AI-
 
 ## How Can CMOs Prove Measurable Impact?
 
-Proving marketing’s impact remains difficult, particularly in B2B technology, where long sales cycles and large buying groups complicate direct attribution. The [2026 State of B2B Go-to-Market report by Outcomes Rocket](https://cdn.prod.website-files.com/67f6cac53493cca03c180dc3/69cac1d66eb28d4c11d9d410_The%202026%20State%20of%20B2B%20Go-to-Market%20(GTM)%20Strategy%20Report%20(2).pdf) found that on average 24% of go-to-market budgets go to initiatives with no traceable commercial outcome. Part of that is brand work, whose effect cannot be tied to any single deal. That effect still leaves traces in the pipeline: in inquiries that arrive without a campaign, and in the win rates and sales cycles of accounts that already know the brand. Testing this requires data that marketing and sales capture together.
+Proving marketing’s impact remains difficult, particularly in B2B technology, where long sales cycles and large buying groups complicate direct attribution. The [2026 State of B2B Go-to-Market report by Outcomes Rocket](https://cdn.prod.website-files.com/67f6cac53493cca03c180dc3/69cac1d66eb28d4c11d9d410_The%202026%20State%20of%20B2B%20Go-to-Market%20(GTM)%20Strategy%20Report%20(2).pdf) found that on average 24% of go-to-market budgets go to initiatives with no traceable commercial outcome. Part of that is brand work, whose effect cannot be tied to any single deal. Brand work still leaves traces in the pipeline. They show up in inquiries that arrive without a campaign and in the win rates and sales cycles of accounts that already know the brand. Testing this requires data that marketing and sales capture together.
 
 ### Why Measurement Starts with CRM Discipline
 
 Without a shared CRM connected to the marketing tools, marketing’s contribution simply cannot be measured. The system itself is the smaller part of the investment. The larger part is discipline. In Validity’s [State of CRM Data Management 2025](https://www.validity.com/resource-center/the-state-of-crm-data-management-in-2025/), 76% of respondents said less than half of their CRM data is accurate and complete, and 37% reported that staff fabricate data to satisfy decision makers.
 
-I have seen how quickly that gap becomes expensive. My team’s results depended on sales entering the deals that came from our leads, and we were tied to those numbers financially. Selling through resellers made attribution even harder. Once, the same CRM produced different results depending on who looked: a permissions problem meant headquarters could not see certain leads in the regions. Without shared definitions, clear rules for who enters what and when, and one reporting source for marketing and sales, the numbers stay open to challenge. And numbers open to challenge cannot carry a budget request.
+I have seen how quickly that gap becomes expensive. My team’s results depended on sales entering the deals that came from our leads, and we were tied to those numbers financially. Selling through resellers made attribution even harder. Once, the same CRM produced different results depending on who looked. A permissions problem meant headquarters could not see certain leads in the regions. Without shared definitions, clear rules for who enters what and when, and one reporting source for marketing and sales, the numbers stay open to challenge. And numbers open to challenge cannot carry a budget request.
 
 ### Measuring Influence Across the Buying Group
 
-How deep the integration needs to go depends on complexity. When several channels generate leads, several sellers or partners work them, and budget decisions depend on knowing which programs create pipeline, marketing automation should be directly connected to the CRM. Attribution that credits a deal to individual touchpoints adds little. A buying group with many stakeholders researches for months, much of it outside any system. Influence is the more useful measure: which won deals did marketing touch, and how do they compare on win rate, deal size, and velocity? Combined with asking new customers how they found the company, that gives the board a picture it can follow.
+How deep the integration needs to go depends on complexity. When several channels generate leads, several sellers or partners work them, and budget decisions depend on knowing which programs create pipeline, marketing automation should be directly connected to the CRM. Attribution that credits a deal to individual touchpoints adds little. A buying group with many stakeholders researches for months, much of it outside any system. It is more useful to look at the deals that were won. Which of them did marketing touch, and how do they compare on win rate, deal size, and velocity? Combined with asking new customers how they found the company, that gives the board a picture it can follow.
 
 With that foundation in place, a CMO can talk about the numbers that count in the boardroom. Our guide to [B2B marketing ROI and the KPIs the C-suite tracks](/2025/10/13/b2b-marketing-roi-and-kpis/) covers five of them, from CAC to marketing-influenced revenue, with a calculator to test your own numbers.
 
@@ -123,13 +123,13 @@ Marketing and sales work toward the same revenue target, often with different id
 
 ### One Commercial Agreement for Both Teams
 
-The foundation is a commercial agreement that binds both teams. Which companies and roles are the target? When is a lead ready for sales? How does the handover work? Once these questions are answered together, sales feedback becomes direct working material for marketing: which leads turn into conversations and deals, and what does that mean for the next campaign?
+The foundation is a commercial agreement that binds both teams. Which companies and roles are the target? When is a lead ready for sales? How does the handover work? When marketing and sales answer these questions together, marketing can work directly with feedback from sales. Sales reports which leads turn into conversations and deals, and marketing plans the next campaign accordingly.
 
 ### One Narrative for Website, Sales, and Partners
 
 A shared message matters just as much. Marketing, sales, and product need one narrative that explains what the company stands for, what sets it apart, and what value it delivers, in the same language on the website, in the sales conversation, and in the proposal. AI search makes this a precondition. Buyers now research with ChatGPT, Perplexity, or Google’s AI Overviews before they make first contact, and the B2B buyer journey has shifted fundamentally as a result.
 
-AI systems assemble their answers from many sources: websites, data sheets, trade articles, and partner pages. The more consistently these sources describe a company, the more precisely AI can place it. That helps decide who makes the shortlist before a buyer ever speaks to sales.
+AI systems assemble their answers from many sources, from a company’s own website and data sheets to trade media and its partners’ pages. The more consistently these sources describe a company, the more precisely AI can place it. That helps decide who makes the shortlist before a buyer ever speaks to sales.
 
 Selling through resellers makes the task bigger. I know from experience how quickly things drift apart. Partners run their own websites, and the brand needs to be positioned there the same way as on its own site. When something changes, whether a new product, a new feature, or a sharpened message, someone has to make sure the update reaches every partner and goes live. Without a fixed process for this, old promises stay online, and AI systems keep citing them.
 
@@ -141,33 +141,33 @@ Market analysis used to be an expensive project. Buyer personas and competitive 
 
 This kind of analysis has a weak spot: the citation loop. AI systems mostly reflect what is published and cited most often, and a growing share of those publications is itself produced with AI. The opinions that already dominate a market get amplified. [Research on so-called model collapse, published in Nature](https://www.nature.com/articles/s41586-024-07566-y), also shows that models trained on AI-generated content gradually lose rare perspectives. An AI-supported market analysis therefore shows mainly what is written about a market. Early signals and dissenting views get lost easily, because they barely appear in the sources AI systems draw their answers from.
 
-People provide the reality check. Questions and objections from sales conversations, the reasons deals are won and lost, and the voices of customers reveal what actually moves buyers, often long before anyone writes about it. A reliable analysis combines both: the breadth of AI and the experience of those who talk to customers every day.
+People provide the reality check. Questions and objections from sales conversations, the reasons deals are won and lost, and the voices of customers reveal what actually moves buyers, often long before anyone writes about it. A reliable analysis combines the breadth of AI with the experience of those who talk to customers every day.
 
 ## Org Design Decisions for B2B Marketing Teams
 
-A B2B marketing organization today covers a wide range: strategy, positioning, and product marketing; brand, PR, and content; demand generation; paid and organic; web development and design; events; partner and customer marketing; and marketing operations. Each of these functions raises three questions. Should it be organized centrally or in the countries? Should it stay in-house or be outsourced? And what does AI change about it?
+A B2B marketing organization today spans strategy, positioning, and product marketing; brand, PR, and content; demand generation; paid and organic; web development and design; events; partner and customer marketing; and marketing operations. Each of these functions raises three questions. Should it be organized centrally or in the countries? Should it stay in-house or be outsourced? And what does AI change about it?
 
 ### Central or Regional
 
-What needs to be consistent belongs at the center: brand, narrative, data, and platforms. What needs market proximity stays in the countries: events, partners, language, and direct customer contact. Digital marketing is harder to place. SEO and visibility in AI answers follow the same rules everywhere, and that knowledge belongs at the center. The content itself needs native speakers who know the regional market, because search terms, questions, and technical language differ from country to country. The answer is central expertise with regional execution: the center sets standards, tools, and training, and the countries contribute language and market knowledge.
+Brand, narrative, data, and platforms need to be consistent, so they belong at the center. Events, partners, language, and direct customer contact need market proximity and stay in the countries. Digital marketing is harder to place. SEO and visibility in AI answers follow the same rules everywhere, and that knowledge belongs at the center. The content itself needs native speakers who know the regional market, because search terms, questions, and technical language differ from country to country. The answer is central expertise with regional execution. The center sets standards, tools, and training, and the countries contribute language and market knowledge.
 
 ### In-House or Outsourced
 
-What creates differentiation and requires deep knowledge of the company and its customers stays in-house: strategy, positioning, product marketing, and the subject-matter substance of content. Outsourcing pays off for specialist skills or capacity peaks, provided the external partner is closely integrated. When a partner stays at arm’s length, managing them costs more than outsourcing saves. I know from experience how quickly social media agencies in particular can complicate simple processes.
+Strategy, positioning, product marketing, and the subject-matter substance of content create differentiation and require deep knowledge of the company and its customers. They stay in-house. Outsourcing pays off for specialist skills or capacity peaks, provided the external partner is closely integrated. When a partner stays at arm’s length, managing them costs more than outsourcing saves. I know from experience how quickly social media agencies in particular can complicate simple processes.
 
 ### What AI Changes in Content and Design
 
-AI changes this calculation even further. Copy, variants, and translations now take a fraction of the time with AI, so outsourcing pure production work matters less. What matters is substance: a well-founded core piece such as a technical article or a study, from which social posts, newsletters, and ad copy are derived. When these derivatives stay close to the core piece, message and expertise remain consistent across every channel. Our [model of Architect, Orchestrator, Content Engineer, and Production Team](/2025/10/11/ai-in-b2b-marketing-guide/) describes how roles shift in a content team built this way.
+AI changes this calculation even further. Copy, variants, and translations now take a fraction of the time with AI, so outsourcing pure production work matters less. Substance matters all the more. Everything starts with a well-founded technical article or study, and social posts, newsletters, and ad copy are derived from it. When these derivatives stay close to the core piece, message and expertise remain consistent across every channel. Our [model of Architect, Orchestrator, Content Engineer, and Production Team](/2025/10/11/ai-in-b2b-marketing-guide/) describes how roles shift in a content team built this way.
 
 Graphic design follows a similar line. The core design, meaning brand identity, design system, and key visuals, needs the skill of experienced designers and fits well with an agency or a specialized team. Variants, formats, and channel adaptations are produced in-house, with AI and based on those templates.
 
 ## When Does Market Shaping Start?
 
-Gartner describes market shaping as the ability to influence market dynamics by identifying and fulfilling unmet customer needs. According to a [Gartner survey of 125 CEOs and CFOs](https://www.gartner.com/en/newsroom/press-releases/2024-12-03-gartner-identifies-top-three-priorities-for-cmos-to-deliver-marketing-excellence-in-2025), only 14% of CMOs do this effectively. It pays off: companies whose CMO shapes the market are 2.6 times more likely to exceed their revenue and profit goals. Market shaping starts where the analysis of market signals ends, with the decision to turn a recognized need into your own story before competitors do.
+Gartner describes market shaping as the ability to influence market dynamics by identifying and fulfilling unmet customer needs. According to a [Gartner survey of 125 CEOs and CFOs](https://www.gartner.com/en/newsroom/press-releases/2024-12-03-gartner-identifies-top-three-priorities-for-cmos-to-deliver-marketing-excellence-in-2025), only 14% of CMOs do this effectively. Companies whose CMO shapes the market are 2.6 times more likely to exceed their revenue and profit goals. Market shaping starts where the analysis of market signals ends, with the decision to turn a recognized need into your own story before competitors do.
 
 ### Claiming the Story Before Competitors Do
 
-I saw this at TomTom Telematics. Many people regarded the fleet management solution as a tool for companies to monitor their employees. In 2012, we repositioned it around the CO2 savings that come from more efficient driving, at a time when climate protection was far less widely discussed in business than it is today. The Europe-wide campaign ran with partners such as DEKRA in Germany and the automobile club RACE in Spain, supported by local PR, demand generation, and lead generation. We killed several birds with one stone: the solution became likable, stood for environmental protection, and shed its image as a surveillance tool.
+I saw this at TomTom Telematics. Many people regarded the fleet management solution as a tool for companies to monitor their employees. In 2012, we repositioned it around the CO2 savings that come from more efficient driving, at a time when climate protection was far less widely discussed in business than it is today. The Europe-wide campaign ran with partners such as DEKRA in Germany and the automobile club RACE in Spain, supported by local PR, demand generation, and lead generation. We killed several birds with one stone. The solution became likable, stood for environmental protection, and shed its image as a surveillance tool.
 
 ### Regulation as a Chance to Shape Markets
 
@@ -177,7 +177,7 @@ Today, such opportunities often come from regulation. When new rules such as the
 
 The six responsibilities work together. Capital allocation and measurable impact secure the board’s trust. Sales and marketing alignment and the right organization make the strategy executable. Market signals and market shaping give it direction.
 
-A common thread runs through all six. AI makes analysis, copy, and variants fast and cheap, for every company alike. The difference therefore comes from the capabilities AI does not provide: the judgment to know which output is right, the discipline to make numbers hold up, a message that carries across every channel, and a direct line to the people who talk to customers every day.
+A common thread runs through all six. AI makes analysis, copy, and variants fast and cheap, for every company alike. The difference therefore comes from the capabilities AI does not provide. These include the judgment to know which output is right, the care that goes into CRM data so that even the CFO trusts the numbers, a message that carries across every channel, and a direct line to the people who talk to customers every day.
 
 Six questions help you assess where you stand:
 
