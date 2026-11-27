@@ -2,9 +2,9 @@
 key: battery-passport-marketing
 lang: en
 permalink: /2026/11/27/battery-passport-marketing/
-title: "From Promises to Data. How Marketing Turns the Battery Passport into Selling Points"
+title: "How the Battery Passport Becomes a Selling Point"
 dek: "Starting February 2027, the battery passport makes the performance figures of storage systems comparable. Marketing translates them into arguments for every buyer group, from engineering to executive leadership."
-seoTitle: "Battery Passport Data as Selling Points for Storage"
+seoTitle: "How the Battery Passport Becomes a Selling Point"
 description: "Starting February 18, 2027, cycle life, efficiency and warranty sit in the battery passport. How storage manufacturers turn them into selling points for every buyer group."
 keyphrase: battery passport marketing
 published: 2026-11-27

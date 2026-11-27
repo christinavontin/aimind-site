@@ -2,9 +2,9 @@
 key: battery-passport-marketing
 lang: de
 permalink: /de/2026/11/27/battery-passport-marketing/
-title: "Aus Versprechen werden Daten. Wie das Marketing den Batteriepass in Argumente verwandelt"
+title: "Wie der Batteriepass zum Verkaufsargument wird"
 dek: "Der Batteriepass macht die Leistungswerte von Batteriespeichern ab Februar 2027 vergleichbar. Das Marketing übersetzt sie in Argumente für jede Käufergruppe, von der Technik bis zur Geschäftsführung."
-seoTitle: "Batteriepass als Verkaufsargument für Batteriespeicher"
+seoTitle: "Wie der Batteriepass zum Verkaufsargument wird"
 description: "Ab 18. Februar 2027 stehen Lebensdauer, Wirkungsgrad und Garantie im Batteriepass. Wie Hersteller von Batteriespeichern daraus Argumente für jede Käufergruppe machen."
 keyphrase: Batteriepass Marketing
 published: 2026-11-27
