@@ -31,8 +31,9 @@ const { Content, headings } = await render(entry);
 const toc = headings.filter((h) => h.depth === 2);
 const words = (entry.body ?? '').split(/\s+/).length;
 const minutes = Math.max(1, Math.round(words / 220));
+const tocLabel = d.role === 'spoke' ? (lang === 'de' ? 'In diesem Artikel' : 'In this article') : t.toc;
 const readLabel = lang === 'de' ? `${minutes} Min. Lesezeit` : `${minutes} min read`;
-const kicker = lang === 'de' ? 'Leitfaden' : 'Guide';
+const kicker = d.role === 'spoke' ? (lang === 'de' ? 'Fachartikel' : 'Article') : (lang === 'de' ? 'Leitfaden' : 'Guide');
 
 const url = abs(d.permalink);
 const homeUrl = abs(t.home);
@@ -100,8 +101,8 @@ jsonLd.push({
       </section>
       <div class="a-body">
         {toc.length > 2 && (
-          <aside class="toc" aria-label={t.toc}>
-            <p>{t.toc}</p>
+          <aside class="toc" aria-label={tocLabel}>
+            <p>{tocLabel}</p>
             <ol>
               {toc.map((h: { slug: string; text: string }) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
               {faq.length > 0 && <li><a href="#faq">{t.faq}</a></li>}

@@ -79,6 +79,13 @@ const en = {
       text: 'The formula for marketing ROI fits on a single line. The hard part is attributing revenue to marketing. Five KPIs make that contribution visible, and a calculator shows how much a campaign can afford to cost.',
     },
   ],
+  artTitle: 'Articles',
+  articles: [
+    {
+      kick: 'Battery Passport · 4 min read', title: 'From Promises to Data. How Marketing Turns the Battery Passport into Selling Points', href: '/2026/11/27/battery-passport-marketing/', more: 'Read the Article',
+      text: 'Starting February 2027, every new battery storage system carries its performance figures in a battery passport, in the same fields for every manufacturer. What those figures mean to engineering, finance, procurement and leadership isn’t in the passport. Huawei and Volvo already show how they become selling points.',
+    },
+  ],
   careerTitle: 'Experience from Inside Technology Companies',
   careerIntro: 'I have worked in marketing for international technology and consulting companies since 2000, in leadership roles since 2007. Today I bring that experience to companies that need marketing at this level without building a large team.',
   careerLink: 'Full career on LinkedIn',
@@ -162,6 +169,13 @@ const de: typeof en = {
     {
       kick: 'Controlling · 15 Min. Lesezeit', title: 'B2B-Marketing-ROI, der die Geschäftsführung überzeugt', href: '/de/2025/10/13/b2b-marketing-roi-and-kpis/', more: 'Zum Leitfaden',
       text: 'Die Formel für den Marketing-ROI passt in eine Zeile. Schwierig wird es bei der Frage, welcher Umsatz dem Marketing zuzurechnen ist. Fünf Kennzahlen machen diesen Beitrag sichtbar, und ein Rechner zeigt, wie viel eine Kampagne kosten darf.',
+    },
+  ],
+  artTitle: 'Fachartikel',
+  articles: [
+    {
+      kick: 'Batteriepass · 4 Min. Lesezeit', title: 'Aus Versprechen werden Daten. Wie das Marketing den Batteriepass in Argumente verwandelt', href: '/de/2026/11/27/battery-passport-marketing/', more: 'Zum Artikel',
+      text: 'Ab Februar 2027 trägt jeder neue Batteriespeicher seine Leistungswerte im Batteriepass, bei allen Herstellern in denselben Feldern. Was die Zahlen für Technik, Finanzen, Einkauf und Geschäftsführung bedeuten, steht nicht darin. Huawei und Volvo zeigen schon heute, wie daraus Verkaufsargumente werden.',
     },
   ],
   careerTitle: 'Erfahrung aus Technologie-Unternehmen',
@@ -328,6 +342,25 @@ const jsonLd = [
           ))}
         </div>
       </div>
+      {c.articles.length > 0 && (
+        <div class="arts" id="articles">
+          <p class="six-label rv">{c.artTitle}</p>
+          <div class:list={['arts-row', { one: c.articles.length === 1 }]}>
+            {c.articles.map((a) => (
+              <article class="rv">
+                <div class="arts-t">
+                  <p class="kick">{a.kick}</p>
+                  <h3><a href={a.href} class="nl">{a.title}</a></h3>
+                </div>
+                <div class="arts-x">
+                  <p class="tease">{a.text}</p>
+                  <a href={a.href} class="txt">{a.more}</a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   </section>
 

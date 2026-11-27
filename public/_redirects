@@ -159,11 +159,11 @@
 /de/2026/01/02/content-for-b2b-marketing/ /de/2025/10/11/ai-in-b2b-marketing-guide/ 301
 /de/2026/01/02/content-for-b2b-marketing /de/2025/10/11/ai-in-b2b-marketing-guide/ 301
 
-# DPP and circularity → CMO hub; delete these lines when the reworked DPP article returns, and point the circularity articles to it
-/2026/07/19/digital-product-passports-infrastructure/ /2025/07/31/challenges-for-b2b-cmo/ 301
-/2026/07/19/digital-product-passports-infrastructure /2025/07/31/challenges-for-b2b-cmo/ 301
-/de/2026/07/19/digital-product-passports-infrastructure/ /de/2025/07/31/challenges-for-b2b-cmo/ 301
-/de/2026/07/19/digital-product-passports-infrastructure /de/2025/07/31/challenges-for-b2b-cmo/ 301
+# DPP article → battery passport article (successor, Nov 2026); circularity articles → CMO hub
+/2026/07/19/digital-product-passports-infrastructure/ /2026/11/27/battery-passport-marketing/ 301
+/2026/07/19/digital-product-passports-infrastructure /2026/11/27/battery-passport-marketing/ 301
+/de/2026/07/19/digital-product-passports-infrastructure/ /de/2026/11/27/battery-passport-marketing/ 301
+/de/2026/07/19/digital-product-passports-infrastructure /de/2026/11/27/battery-passport-marketing/ 301
 /2026/04/12/cmos-guide-to-industrial-circularity-2026/ /2025/07/31/challenges-for-b2b-cmo/ 301
 /2026/04/12/cmos-guide-to-industrial-circularity-2026 /2025/07/31/challenges-for-b2b-cmo/ 301
 /de/2026/04/12/cmos-guide-to-industrial-circularity-2026/ /de/2025/07/31/challenges-for-b2b-cmo/ 301

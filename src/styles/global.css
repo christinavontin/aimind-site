@@ -202,6 +202,19 @@ h1 .hl > span { display: inline-block; position: relative; padding-right: .12em;
 .res-main > p.tease { margin: 20px 0 0; color: var(--body); max-width: 58ch; }
 .res-side p.tease { margin: 14px 0 0; font-size: 17px; color: var(--body); }
 .res .txt { margin-top: 20px; }
+/* Articles row under the guides: one article = one wide card (title left, teaser right); two or three = columns */
+.arts { margin-top: 72px; }
+.arts .six-label { margin: 0 0 20px; }
+.arts-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px 56px; }
+.arts-row article { border-top: 2px solid var(--navy); padding-top: 28px; min-width: 0; }
+.arts-row.one article { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 20px 56px; align-items: end; }
+.arts h3 { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 28px; line-height: 1.15; }
+.arts-row.one h3 { font-size: clamp(30px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.01em; }
+.arts .kick { margin: 0 0 14px; }
+.arts p.tease { margin: 14px 0 0; font-size: 17px; color: var(--body); }
+.arts-row.one p.tease { margin: 0; }
+.arts .txt { margin-top: 20px; }
+@media (max-width: 820px) { .arts { margin-top: 56px; } .arts-row.one article { grid-template-columns: 1fr; gap: 0; } .arts-row.one p.tease { margin-top: 14px; } }
 .six-label { margin: 28px 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--slate); }
 .six { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0 32px; font-size: 16px; }
 .six li { padding: 10px 0; border-top: 1px solid var(--line); }
