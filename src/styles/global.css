@@ -207,7 +207,7 @@ h1 .hl > span { display: inline-block; position: relative; padding-right: .12em;
 .arts .six-label { margin: 0 0 20px; }
 .arts-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px 56px; }
 .arts-row article { border-top: 2px solid var(--navy); padding-top: 28px; min-width: 0; }
-.arts-row.one article { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 20px 56px; align-items: end; }
+.arts-row.one article { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 20px 56px; align-items: start; }
 .arts h3 { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 28px; line-height: 1.15; }
 .arts-row.one h3 { font-size: clamp(30px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.01em; }
 .arts .kick { margin: 0 0 14px; }
