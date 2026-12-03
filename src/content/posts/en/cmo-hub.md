@@ -93,9 +93,9 @@ AI was sold as a way to make output cheap. The bills tell a different story. In 
 
 AI produces drafts that sound plausible, which is exactly why its errors don't announce themselves. Someone who has been in those situations can judge whether a product claim holds up with the customer's procurement team, whether a comparison with a competitor can be backed up, or whether a message lands differently in the target market. That judgment comes from making decisions and living with their consequences.
 
-Experienced people gain value as AI takes on more of the work. The more drafts AI produces, the more depends on deciding which one holds up. A budget that funds AI credits without funding that judgment buys volume without direction. And cutting experienced staff now because they cost more than younger hires saves money exactly where AI is least able to step in.
+Experienced people gain value as AI takes on more of the work. The more drafts AI produces, the more depends on deciding which one holds up. A budget that funds AI credits without funding that judgment buys volume without direction. And cutting experienced staff now because they cost more than younger hires saves money where AI is least able to step in.
 
-There is also a question that reaches beyond this year's budget. AI now takes over first drafts, research, and summaries. Junior staff have built their judgment on exactly this work. If that work disappears, companies need another way for them to gain the experience that turns them into experts.
+There is also a question that reaches beyond this year's budget. AI now takes over first drafts, research, and summaries. Junior staff have built their judgment on this work. If that work disappears, companies need another way for them to gain the experience that turns them into experts.
 
 The organizations that get this right invest differently. Gartner found that AI-ready organizations allocate 21.3% of their marketing budget to AI and run marketing budgets averaging 8.9% of revenue, well above the 7.8% average.
 
