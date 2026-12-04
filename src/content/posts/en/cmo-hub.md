@@ -177,7 +177,7 @@ Today, such opportunities often come from regulation. When new rules such as the
 
 The six responsibilities work together. Capital allocation and measurable impact secure the board’s trust. Sales and marketing alignment and the right organization make the strategy executable. Market signals and market shaping give it direction.
 
-A common thread runs through all six. AI makes analysis, copy, and variants fast and cheap, for every company alike. The difference therefore comes from the capabilities AI does not provide. These include the judgment to know which output is right, the care that goes into CRM data so that even the CFO trusts the numbers, a message that carries across every channel, and a direct line to the people who talk to customers every day.
+A common thread runs through all six. AI makes analysis, copy, and variants fast and cheap, for every company alike. So the difference lies in what AI cannot do. These include the judgment to know which output is right, the care that goes into CRM data so that even the CFO trusts the numbers, a message that carries across every channel, and a direct line to the people who talk to customers every day.
 
 Six questions help you assess where you stand:
 
